@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+	<title>俄羅斯 - 小狗旅遊</title>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+	<link rel="stylesheet" type="text/css" href="style.css">
+
+	<!-- bootstrap 5 css-->
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+		integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+	<!-- fonts -->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=UoqMunThenKhung&display=swap" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&display=swap" rel="stylesheet">
+	<script src="js/script.js" defer></script>
+
+	<style>
+		.card-place-1 {
+			background-image: url('images/red_card_3.jpg');
+		}
+
+		.card-place-2 {
+			background-image: url('images/red_card_2.webp');
+		}
+
+		.card-place-3 {
+			background-image: url('images/red_card_6.jpg');
+		}
+
+		#group_media {
+			background-image: url('images/bg_red_1.webp');
+			padding: 0px 70px 0px 70px;
+		}
+
+		.introduction_text {
+			border-left: 5px solid red;
+		}
+
+
+		#dog_video h1 {
+			color: rgb(237 98 98);
+			text-shadow: 1px 1px 1px #7c1313;
+		}
+
+		#pet_friendly_text {
+			text-shadow: 2px 2px 1px #cd5959;
+		}
+
+		#background-2 {
+			background: #d9a1a121;
+		}
+
+		.card-title {
+			background-color: #e4c4c4b3 !important;
+		}
+	</style>
+
+
+</head>
+
+
+<body>
+
+
+
+	<nav class="navbar navbar-expand-lg navbar-light">
+		<div class="container-fluid">
+			<a class="navbar-brand" href="index.html">
+				<div id="travel_logo">
+					<img src="images/logo.png">
+					<p>小狗旅遊</p>
+				</div>
+			</a>
+			<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+				aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+				<span class="navbar-toggler-icon"></span>
+			</button>
+			<div class="collapse navbar-collapse" id="navbarNav">
+				<ul class="navbar-nav">
+					<li class="nav-item">
+						<a class="nav-link active" aria-current="page" href="index.html">Home</a>
+					</li>
+					<li class="nav-item">
+						<a class="nav-link" href="france.html">Travel</a>
+					</li>
+					<li class="nav-item">
+						<a class="nav-link" href="contactUs.html">Contact Us</a>
+					</li>
+
+				</ul>
+			</div>
+		</div>
+	</nav>
+
+	<header>
+		<!-- banner -->
+
+
+		<div id="banner_size">
+			<div id="carouselExampleControls" class="carousel slide" data-bs-ride="carousel">
+				<div class="carousel-inner">
+
+					<div id="banner_russia_dog" class="container-fluid carousel-item active banner_dog_image">
+						<div class="row text-center">
+							<!-- banner image -->
+							<div id="banner_image_size" class="col-6" title="Hello~ 🐶">
+								<img src="images/russia_dog.png" alt="Russia dog"
+									class="dog_pic rounded mx-auto d-block" />
+
+							</div>
+
+							<!-- banner text -->
+							<div id="banner_text" class="col-6">
+								<h1 class="h1">俄羅斯</h1>
+								<p>擁有身形巨大的高加索犬，適應寒冷嚴峻的氣候。</p>
+								<details>
+									<summary>查看更多</summary>
+									俄羅斯的犬隻文化充滿了與極端氣候對抗的壯麗色彩，高加索犬正是其中的代表！
+								</details>
+
+							</div>
+						</div>
+					</div>
+
+
+					<div id="banner_russia_1" class="container-fluid carousel-item banner_place_image">
+						<div class="row text-center">
+							<!-- banner image -->
+							<div id="banner_image_size" class="col-6">
+
+							</div>
+
+							<!-- banner text -->
+							<div id="banner_place_text" class="col-6">
+								<img src="images/russia_dog.png" width="150px" alt="dog"
+									id="img-reverse-left-and-right">
+								<h1 class="h1">察里津諾莊園與公園</h1>
+								<p>裡是莫斯科最美、最具規模的皇家莊園之一。園區內有宏偉的哥德式宮殿建築、大片森林、草皮與優美的湖泊。</p>
+								<details>
+									<summary>查看更多</summary>
+									您可以一邊欣賞古典浪漫的紅磚白飾宮殿與歐式景觀，一邊帶著愛犬漫步在林蔭大道與湖畔。
+								</details>
+
+							</div>
+						</div>
+					</div>
+
+					<div id="banner_russia_2" class="container-fluid carousel-item banner_place_image">
+						<div class="row text-center">
+							<!-- banner image -->
+							<div id="banner_image_size" class="col-6">
+
+							</div>
+
+							<!-- banner text -->
+							<div id="banner_place_text" class="col-6">
+								<img src="images/russia_dog.png" width="150px" alt="dog"
+									id="img-reverse-left-and-right">
+								<h1 class="h1">扎里亞季耶公園</h1>
+								<p>位於莫斯科市中心、緊鄰紅場與克里姆林宮旁，是融合現代科技與自然地貌的超現代化城市公園。</p>
+								<details>
+									<summary>查看更多</summary>
+									可以在繁華的紅場旁邊，帶著毛小孩直接走入綠意盎然的景觀設計空間，還能從懸浮橋上眺望莫斯科河與克里姆林宮的壯麗天際線。
+								</details>
+
+							</div>
+						</div>
+					</div>
+
+					<div id="banner_russia_3" class="container-fluid carousel-item banner_place_image">
+						<div class="row text-center">
+							<!-- banner image -->
+							<div id="banner_image_size" class="col-6">
+
+							</div>
+
+							<!-- banner text -->
+							<div id="banner_place_text" class="col-6">
+								<img src="images/russia_dog.png" width="150px" alt="dog"
+									id="img-reverse-left-and-right">
+								<h1 class="h1">葉卡捷琳娜公園 / 普希金鎮</h1>
+								<p>位於聖彼得堡近郊，是俄羅斯羅曼諾夫皇室的夏日行宮所在地。以氣勢磅礡的宮殿與極具法式、英式幾何美學的皇家園林著稱。</p>
+								<details>
+									<summary>查看更多</summary>
+									走在佈滿雕塑、運河與皇家林園的歷史步道上，周遭充滿濃厚的沙俄帝國風情，是體驗北國宮廷風光的絕佳選擇。
+								</details>
+
+							</div>
+						</div>
+					</div>
+
+				</div>
+
+
+
+				<!-- 上一個 -->
+				<button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls"
+					data-bs-slide="prev">
+					<span class="carousel-control-prev-icon" aria-hidden="true"></span>
+					<span class="visually-hidden">Previous</span>
+				</button>
+
+				<!-- 下一個 -->
+				<button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls"
+					data-bs-slide="next">
+					<span class="carousel-control-next-icon" aria-hidden="true"></span>
+					<span class="visually-hidden">Next</span>
+				</button>
+			</div>
+		</div>
+	</header>
+
+
+
+	<main>
+		<div class="dog_toy_left_top">
+			<img src="images/dog_toy_2.png" alt="dog toy left" width="80px" />
+		</div>
+
+		<div class="dog_toy_left_center">
+			<img src="images/dog_toy_3.png" alt="dog toy left center" width="80px" />
+		</div>
+
+		<div class="dog_toy_left_bottom">
+			<img src="images/dog_toy_4.png" alt="dog toy left bottom" width="80px" />
+		</div>
+
+		<div class="dog_toy_right_top">
+			<img src="images/dog_toy_5.png" alt="dog toy right top" width="80px" />
+		</div>
+
+		<div class="dog_toy_right_center">
+			<img src="images/dog_toy_6.png" alt="dog toy right center" width="80px" />
+		</div>
+
+		<div class="dog_toy_right_bottom">
+			<img src="images/dog_toy_8.png" alt="dog toy right bottom" width="80px" />
+		</div>
+
+
+
+
+		<div id="place_tag">
+			<div class="container-fulid">
+				<div class="row justify-content-around">
+
+					<div id="place_tag_icon" class="col-2 active">
+						<a href="france.html">
+							<div class="place_tag_link animates_smoothly">
+								<img src="images/france_dog_female_logo.png" alt="france dog logo" class="">
+								<h1>法國</h1>
+							</div>
+						</a>
+					</div>
+
+
+					<div id="place_tag_icon" class="col-2">
+						<a href="germany.html">
+							<div class="place_tag_link animates_smoothly">
+								<img src="images/germany_dog_logo_2.png" alt="germany dog logo">
+								<h1>德國</h1>
+							</div>
+						</a>
+					</div>
+
+					<div id="place_tag_icon" class="col-2">
+						<a href="russia.html">
+							<div class="place_tag_link animates_smoothly">
+								<img src="images/russia_logo_2.png" alt="russia dog logo">
+								<h1>俄羅斯</h1>
+							</div>
+						</a>
+					</div>
+
+					<div id="place_tag_icon" class="col-2">
+						<a href="mexico.html">
+							<div class="place_tag_link animates_smoothly">
+								<img src="images/mexico_logo.png" alt="mexico dog logo">
+								<h1>墨西哥</h1>
+							</div>
+						</a>
+					</div>
+
+				</div>
+			</div>
+		</div>
+
+		<div class="container-fuild">
+			<div id="group_media" class="row justify-content-around">
+				<!-- media -->
+				<div id="video_and_pic" class="col-4 m-1 p-5">
+
+					<!-- image 
+						<div>
+							<Marquee>
+								<img src="images/france_dog.png" alt="dog" class="imgcss">
+								<img src="images/france_1.jpg" alt="dog" class="imgcss">
+								<img src="images/france_dog_2.jpg" alt="dog" class="imgcss">
+								<img src="images/france_2.jpg" alt="dog" class="imgcss">
+								<img src="images/france_dog_3.jpg" alt="dog" class="imgcss">
+								<img src="images/france_3.jpg" alt="dog" class="imgcss">
+								<img src="images/france_dog_4.jpg" alt="dog" class="imgcss">
+								<img src="images/france_4.jpg" alt="dog" class="imgcss">
+								<img src="images/france_dog_5.jpg" alt="dog" class="imgcss">
+								<img src="images/france_dog_6.jpg" alt="dog" class="imgcss">
+								<img src="images/france_dog_7.jpg" alt="dog" class="imgcss">
+								<img src="images/france_dog_8.jpg" alt="dog" class="imgcss">
+								<img src="images/france_dog_9.jpg" alt="dog" class="imgcss">
+								<img src="images/france_dog_10.jpg" alt="dog" class="imgcss">
+								<img src="images/france_dog_11.jpg" alt="dog" class="imgcss">
+								<img src="images/france_dog_12.jpg" alt="dog" class="imgcss">
+								<img src="images/france_dog_13.jpg" alt="dog" class="imgcss">
+								<img src="images/france_dog_14.jpg" alt="dog" class="imgcss">
+								<img src="images/france_dog.png" alt="dog" class="imgcss" id="img-reverse-left-and-right">
+								
+							</Marquee>
+						</div>-->
+
+					<div class="pic-grid-container">
+						<div class="pic-item1">
+							<img src="images/russia_dog_6.jpg" alt="dog" class="imgcss">
+						</div>
+
+						<div class="pic-item2">
+							<img src="images/russia_dog_1.jpg" alt="dog" class="imgcss">
+						</div>
+
+						<div class="pic-item3">
+							<img src="images/russia_dog_3.jpg" alt="dog" class="imgcss">
+						</div>
+					</div>
+
+				</div>
+
+				<!-- introduction -->
+				<div id="introduction_box" class="col-7 m-1 p-5">
+					<div class="introduction_text">
+						<h1>基本概況</h1>
+						<ul>
+							<li>首都： 莫斯科，第二大城暨文化中心為聖彼得堡</li>
+							<li>概況： 世界面積最大國，橫跨歐亞。主信東正教，通行俄語。</li>
+							<li>文化： 芭蕾舞與托爾斯泰文學享譽全球，建築以洋蔥頭穹頂為特色。</li>
+							<li>生活： 國民外冷內熱，忌送偶數花與隔門檻握手。</li>
+						</ul>
+					</div>
+
+					<div class="introduction_text">
+						<h1>為什麼高加索犬成為俄羅斯的象徵？</h1>
+						<ul>
+							<li>帝國擴張史：源自高加索山脈，18 世紀被沙俄軍隊引進並編入正規軍，成為俄國軍事擴張與邊疆防衛的功臣。。</li>
+							<li>蘇聯鐵幕悍將：蘇聯時期被官方選為軍警與集中營「國有巡邏犬」，更曾駐守柏林圍牆，體現了紅色政權的鐵血紀律。</li>
+							<li>體現民族性格：體型巨大、抗寒耐勞且對敵人殘酷無情，完美投射了俄羅斯「戰鬥民族」強悍、堅韌與不屈的國家形象。</li>
+						</ul>
+					</div>
+
+
+				</div>
+
+			</div>
+		</div>
+
+		<div id="dog_video">
+			<h1>Caucasian Shepherd Dog - Top 10 Facts</h1>
+			<!-- video -->
+			<iframe width="100%" height="450px" src="https://www.youtube.com/embed/QAgpwSlDnM0?si=8OhFXrk1AfD89zzw"
+				title="YouTube video player" frameborder="0"
+				allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+				referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+
+		</div>
+
+
+
+		<div id="background-2" class="container-fuild animates_smoothly p-5">
+
+
+
+			<h2 id="pet_friendly_text">熱門寵物友善旅遊景點</h2>
+
+
+			<div id="card_group" class="container">
+				<div class="row g-4">
+					<div class="col-md-4">
+						<div class="card border border-5 rounded-3 p-2 m-3 card-place-1">
+							<img src="images/russia_1.jpg" class="card-img-top mx-auto d-block img-thumbnail"
+								alt="察里津諾莊園與公園">
+							<div class="card-body">
+								<h5 class="card-title">察里津諾莊園與公園</h5>
+								<p class="card-text">雖然宮殿建築內部不能帶寵物進入，但整片遼闊的皇家花園對牽繩散步的狗狗完全開放，是當地人假日遛狗的熱門去處。
+								</p>
+								<a href="javascript:void(0);" class="btn btn-secondary"
+									onclick="change_russia_1()">在地圖上顯示</a>
+							</div>
+						</div>
+					</div>
+
+					<div class="col-md-4">
+						<div class="card border border-5 rounded-3 p-2 m-3 card-place-2">
+							<img src="images/russia_2.jpg" class="card-img-top mx-auto d-block img-thumbnail"
+								alt="扎里亞季耶公園">
+							<div class="card-body">
+								<h5 class="card-title">扎里亞季耶公園</h5>
+								<p class="card-text">身為市中心少數大型且現代化的開放式公園，園內標誌性的「懸浮橋」以及各類景觀步道都允許牽繩帶狗同行。</p>
+								<a href="javascript:void(0);" class="btn btn-secondary"
+									onclick="change_russia_2()">在地圖上顯示</a>
+							</div>
+						</div>
+					</div>
+
+					<div class="col-md-4">
+						<div class="card border border-5 rounded-3 p-2 m-3 card-place-3">
+							<img src="images/russia_3.jpg" class="card-img-top mx-auto d-block img-thumbnail"
+								alt="葉卡捷琳娜公園 / 普希金鎮">
+							<div class="card-body">
+								<h5 class="card-title">葉卡捷琳娜公園 / 普希金鎮</h5>
+								<p class="card-text">雖然皇宮內部嚴禁寵物入內，但其佔地極為廣闊的戶外公園與湖畔步道允許民眾帶牽繩犬隻進入散步。</p>
+								<a href="javascript:void(0);" class="btn btn-secondary"
+									onclick="change_russia_3()">在地圖上顯示</a>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+
+		<!--
+			<div id="background-3" class="container-fuild">
+				<div class="map-container">
+					<div id="pink_block"></div>
+					<div id="border_block"></div>
+					<h2 id="map_text">巴黎</h2>
+					
+					<div id="map">
+						<div id="map-iframe">
+							<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d83998.96789993884!2d2.2644625740529167!3d48.8588254200801!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47e66e1f06e2b70f%3A0x40b82c3688c9460!2sParis%2C%20France!5e0!3m2!1sen!2shk!4v1790048020363!5m2!1sen!2shk" width="600" height="500" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+							
+						</div>
+					
+					
+					
+					</div>
+					<h2 id="map_text_eng">Paris</h2>
+				</div>	
+			</div>
+			
+			-->
+
+
+		<!-- map -->
+		<div id="map_frame">
+			<iframe
+				src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d577348.5580782051!2d36.72456660992182!3d55.57994606121686!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x46b54afc73d4b0c9%3A0x3d44d6cc5757cf4c!2sMoscow%2C%20Russia!5e0!3m2!1sen!2shk!4v1791537342147!5m2!1sen!2shk"
+				width="100%" height="400px" style="border:0;" allowfullscreen="" loading="lazy"
+				referrerpolicy="strict-origin-when-cross-origin"></iframe>
+
+		</div>
+
+
+		<!-- service -->
+		<div class="our_service">
+			<h1>我們的服務</h1>
+			<!-- link -->
+			<p>小狗旅遊願意提供100%的協助，價錢參考請<a
+					href="https://pettravel.hk/%E5%AF%B5%E7%89%A9%E6%97%85%E8%A1%8C/?gad_source=1&gad_campaignid=23945180114&gbraid=0AAAAABLeUwg7Ja5tZqNT4vlKEkAcSHVvo&gclid=EAIaIQobChMIhODLr9umlwMVvJLWCB1odCm4EAAYASAAEgI2HPD_BwE"
+					alt="pet service">按此</a></p>
+			<p>小狗旅遊基本流程大致如下（建議至少提前 6-9 個月開始準備）：</p>
+
+			<div class="our_service-grid">
+				<div class="our_service-grid_item">
+					<img src="images/russia_dog_2.jpg" alt="service 1" />
+					<h2>植入晶片</h2>
+				</div>
+				<div class="our_service-grid_item">
+					<img src="images/russia_dog_4.jpg" alt="service 2" class="img_top" />
+					<h2>狂犬病疫苗及血清測試</h2>
+				</div>
+				<div class="our_service-grid_item">
+					<img src="images/russia_dog_5.jpg" alt="service 3" />
+					<h2>申請入口許可證</h2>
+				</div>
+				<div class="our_service-grid_item">
+					<img src="images/russia_dog_7.jpg" alt="service 4" />
+					<h2>漁護署加簽</h2>
+				</div>
+				<div class="our_service-grid_item">
+					<img src="images/russia_dog_8.jpg" alt="service 5" />
+					<h2>航空公司預訂</h2>
+				</div>
+				<div class="our_service-grid_item">
+					<img src="images/russia_dog_9.jpg" alt="service 6" />
+					<h2>購買寵物保險</h2>
+				</div>
+			</div>
+
+		</div>
+	</main>
+
+	<footer>
+		<hr>
+
+		<figure class="text-center">
+			<blockquote class="blockquote">
+				<p>金錢可以買到一隻優秀的狗，但只有愛才能讓牠為你搖尾巴</p>
+			</blockquote>
+			<figcaption class="blockquote-footer">
+				金基·弗里德曼 <cite title="Source Title">Kinky Friedman</cite>
+			</figcaption>
+		</figure>
+
+		<p>小狗旅遊 &copy; 2026 All right reserved.</p>
+
+	</footer>
+	<!-- Bootstrap JavaScript -->
+	<!-- Optional JavaScript; choose one of the two! -->
+
+	<!-- Option 1: Bootstrap Bundle with Popper -->
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+		integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+		crossorigin="anonymous"></script>
+
+	<!-- Option 2: Separate Popper and Bootstrap JS -->
+	<!--
+		<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js" integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p" crossorigin="anonymous"></script>
+		<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js" integrity="sha384-cVKIPhGWiC2Al4u+LWgxfKTRIcfu0JTxR+EQDz/bgldoEyl4H0zUF0QKbrJ0EcQF" crossorigin="anonymous"></script>
+		-->
+
+
+</body>
+
+</html>

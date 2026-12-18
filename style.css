@@ -1,0 +1,1056 @@
+			body{
+				background-color: #f5f9ff !important; 
+
+			}
+			div h1, h2, h3, h4, h5, p, details, li{
+				font-family: "UoqMunThenKhung", serif;
+				font-weight: 400;
+				font-style: normal;
+			}
+			.animates_smoothly img{
+			  transition: transform 0.2s ease, filter 0.2s ease; /* 可選最佳實踐：為基礎影像添加過渡效果，使縮放效果平滑過渡，而不是突然跳動 */
+			}
+			
+			#logo img{
+				width:120px;
+			}
+			#logo p{
+				color: white;
+				text-shadow: 1px 1px 1px #12386f;
+			}
+			
+			
+
+
+			/* index page */
+			#index_background{
+				position: relative;
+				min-height: 100vh;
+				background-size:cover;
+				background-repeat:none;
+				/*background-image:linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('images/index_bg_9.jpg');*/
+				background-image: url('images/index_bg_10.jpg');
+			}
+
+			#index_overlay{
+				position: absolute;
+				inset: 0;
+				background-color: rgba(0, 0, 0, 0.3);
+				z-index: 0;
+			}
+			
+			#index_text{
+				position: relative;
+				z-index: 1;
+				width: 100%;
+				height: auto;
+				padding: 50px 0px 30px 0px;
+				background-color: #878ecc4a;
+				text-align: center;
+			}
+			
+			#index_text h1{
+				text-shadow: 1px 1px 1px #5e5437;
+				color: lightgrey;
+				font-size: 55px;
+			}
+			
+			
+			#index_logo{
+				position: relative;
+				z-index: 1;
+				width: 100%;
+				height: 450px;
+				margin-top: 10px;
+			}
+
+			#index_logo_row{
+				display: flex; /* 確保有開啟 flexbox */
+				flex-wrap: wrap; /* 加入這行，允許內容換行 */
+				
+				justify-content: center;
+				padding-top: 60px;
+				
+			}
+			
+			#index_logo_row a{
+				text-shadow: 1px 1px 1px #5e5437;
+				color: lightgrey;
+				text-decoration:none;
+			}
+			
+			#index_logo_row a:hover{
+				text-decoration:none;
+			}
+			
+
+			.index_place_card{
+				max-width: 600px; /* 限制最大寬度為 300px */
+				width: 100%; /* 在小螢幕時自動縮放 */
+				text-align: center;
+				
+			}
+			.index_place_card img{
+				width: 100%;
+				height: auto;
+				border-radius: 15px;
+				background-color: blue;
+				border: 1px double;
+				
+			}
+			.index_place_card img:hover{
+				transform: scale(1.1); /* 放大 1.1 倍 (縮小可以用 0.9) */
+				filter: brightness(1); /* 亮度變為 1.2 倍 */
+			}
+			
+			.index_place_card h1{
+				margin: 10px;
+				font-size: 2em;
+			}
+
+			#index_france_dog img{
+				background:linear-gradient(#0055A4, #FFFFFF, #EF4135);
+			}
+			
+			#index_germany_dog img{
+				background:linear-gradient(#000000, #D00000, #FFCE00);
+			}
+			
+			#index_russia_dog img{
+				background:linear-gradient(#FFFFFF, #0033A0, #D52B1E);
+			}
+			
+			#index_mexico_dog img{
+				background:linear-gradient(#006847, #FFFFFF, #CE1126);
+			}
+
+
+			
+			
+			
+			/* Travel page */
+			/* nav */
+			.navbar{
+				background-color: #878ecc4a;
+				
+				
+			}
+			.navbar-nav li a{
+				text-shadow: 2px 2px 1px #12386f;
+				color: white !important; 
+				
+			}
+			
+			/* travel page logo */
+			#travel_logo img{
+				width:70px;
+			}
+			#travel_logo p{
+				color: white;
+				text-shadow: 1px 1px 1px #12386f;
+				font-size: 15px;
+			}
+			
+			/* banner */
+			#banner_size{
+				width: 100%; /* 將寬度設為小於 100% 的值，或使用 max-width: 1200px; */
+				margin: 0 auto; /* 讓區塊本身水平置中 */
+				height: auto;
+				padding: 3px;
+				border-radius: 15px;
+				background-color: #a63535;
+			}
+			
+			.banner_dog_image{
+				background-size: cover;
+				background-repeat: none;
+				background-position: center; 
+				width: 100%;
+				margin: 0 auto;
+				border-radius: 15px;
+			}
+			
+			#banner_france_dog{
+				background-image: url('images/br_france.jpg');
+
+			}
+			
+			.banner_place_image{
+				background-size: cover;
+				background-repeat: none;
+				background-position: left center; 
+			}
+
+			#banner_france_1{
+				background-image: url('images/france_5.jpg');
+
+			}
+			
+			#banner_france_2{
+				background-image: url('images/france_4.jpg');
+			}
+			
+			#banner_france_3{
+				background-image: url('images/france_3.jpg');
+			}
+			
+			
+			
+			#banner_japan_dog{
+				background-image: url('images/br_japan.jpg');
+			}	
+			
+			#banner_germany_dog{
+				background-image: url('images/br_germany.jpg');
+			}	
+			
+			#banner_germany_1{
+				background-image: url('images/germany_1.jpg');
+			}
+			
+			#banner_germany_2{
+				background-image: url('images/germany_2.jpg');
+			}
+			
+			#banner_germany_3{
+				background-image: url('images/germany_3.jpg');
+			}
+			
+			#banner_russia_dog{
+				background-image: url('images/br_russia.jpg');
+			}
+			
+			#banner_russia_1{
+				background-image: url('images/russia_1.jpg');
+			}
+			
+			#banner_russia_2{
+				background-image: url('images/russia_2.jpg');
+			}
+			
+			#banner_russia_3{
+				background-image: url('images/russia_3.jpg');
+			}
+			
+			
+			#banner_mexico_dog{
+				background-image: url('images/br_mexico.jpg');
+			}
+			
+			#banner_mexico_1{
+				background-image: url('images/mexico_1.jpg');
+			}
+			
+			#banner_mexico_2{
+				background-image: url('images/mexico_2.jpg');
+			}
+			
+			#banner_mexico_3{
+				background-image: url('images/mexico_3.jpg');
+			}
+			
+			
+			#banner_image_size{
+				width: 50%;
+				height: 400px;
+				padding-left: 90px;	
+				padding-top: 30px;
+			}
+			
+			
+			.dog_pic{
+				max-height: 450px; /* 限制最高高度 */
+				width: auto; /* 讓寬度自動等比例調整 */
+				object-fit: cover; /*在保持原本長寬比例的同時，填滿整個外層容器，超出的部分會自動被裁切掉，不會讓畫面變形。*/
+				transition: transform 0.3s ease, filter 0.3s ease; /* 讓變化平滑 */
+				transform: scale(1.3);
+			}
+			
+			.dog_pic:hover{
+				transform: scale(1.7); /* 放大 1.1 倍 (縮小可以用 0.9) */
+				filter: brightness(1); /* 亮度變為 1.2 倍 */
+				
+			}
+			
+			
+			#banner_text {
+				background: linear-gradient(#86b7fe52, #ffffffd4);
+				padding: 50px;
+				width: 40%;
+				height: 10%;
+				margin-top: 50px;
+				margin-bottom: 50px;
+				border-radius: 15px;
+				text-shadow: 2px 2px 1px white;
+				
+			}
+			
+			
+			#banner_text h1{
+				font-size: 100px;
+				color: white;
+			}
+			
+			#banner_text p, details{
+				font-size: 20px;
+				color: #12386f;
+				text-align: left;
+			}
+			
+			#banner_place_text{
+				background: linear-gradient(#86b7fe52, #ffffffd4);
+				padding: 0px 50px 10px 50px;
+				width: 40%;
+				height: 10%;
+				margin-top: 40px;
+				margin-bottom: 40px;
+				border-radius: 15px;
+				font-size: 100px;
+				text-shadow: 2px 2px 1px white;
+				border-left: 5px solid grey;
+				
+			}
+			
+			#banner_place_text h1{
+
+			}
+				
+				
+			#banner_place_text p, details{
+				font-size: 20px;
+				color: #12386f;
+				text-align: left;
+			}
+			
+			/* Contact us banner */
+			#contactUs_banner{
+				background-image:linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('images/france_2.jpg');
+				background-size: cover;
+				
+				width: 100%;
+				height: 300px;
+				
+				padding: 60px;
+
+			}
+			
+			#contactUs_banner h1, ol{		
+				text-align: center;
+				justify-content: center; /* 水平置中 */
+				max-width: 100%; /* 讓它在手機版能自動縮小 */
+				margin: 0 auto; /* 讓整個容器水平置中 */
+				
+			}
+			
+			#contactUs_banner h1{		
+				color: white;
+				padding: 30px;
+			}
+			#contactUs_banner ol li{
+				color: white;
+			}
+			
+			
+			#contactUs_banner a:link{
+                color: orange;
+            }
+
+            #contactUs_banner a:hover{
+                color: lightblue;
+                text-decoration: underline;
+            }
+
+            #contactUs_banner a:visited{
+                color: yellow;
+            }
+
+            #contactUs_banner a:active{
+                color: green;
+            }
+
+            #contactUs_banner a{
+                text-decoration: none;
+            }
+			
+			
+			/* dog toy */
+			.dog_toy_left_top, 
+			.dog_toy_left_center,
+			.dog_toy_left_bottom, 
+			.dog_toy_right_top, 
+			.dog_toy_right_center,
+			.dog_toy_right_bottom {
+				display: block;
+				position: fixed;
+				width: 100px;
+				height: 100px;
+				text-align: center;
+				pointer-events: none; /* 重要：讓滑鼠點擊可穿透裝飾，不干擾下方按鈕 */
+				z-index: 10;
+				opacity: 0.5;				
+			}
+
+			/* 統一對稱的邊距數值 */
+			.dog_toy_left_top {
+				left: 20px;
+				top: 100px;
+				opacity: 1;
+			}
+			
+			.dog_toy_left_center{
+				left: 20px;
+				top: 50%; /* 將物件頂部對齊螢幕的垂直中心線 */
+				transform: translateY(-50%); /* 往上拉回物件自身高度的一半，達到真正的視覺置中 */
+			}
+
+			.dog_toy_left_bottom {
+				left: 20px;
+				bottom: 50px;
+			}
+
+			.dog_toy_right_top {
+				right: 20px;
+				top: 100px;
+			}
+			
+			.dog_toy_right_center{
+				right: 20px;
+				top: 50%;
+				transform: translateY(-50%);
+			}
+
+			.dog_toy_right_bottom {
+				right: 20px;
+				bottom: 50px; 
+				opacity: 1;
+			}
+					
+
+			
+			
+			/* nav place */
+			#place_tag{
+				width: 100%;
+				height: auto;
+				background-color: #fdfde6;
+				padding: 60px;
+				margin: 0px;
+
+			}
+			
+			#place_tag a{
+				text-decoration:none;
+			}
+			
+			#place_tag a:hover{
+				text-decoration:none;
+			}
+			
+			#place_tag_icon{
+				width: 250px;
+				height: auto;
+				padding: 5px 10px 5px 10px;
+				margin: 10px;
+				
+				font-size: 25px;
+				text-align: center;
+				color: #a63535;
+				text-shadow: 1px 1px 1px #2f270d;
+				
+				border: 2px solid;
+				border-radius: 15px;
+				background: linear-gradient(#ffffff33, #f0b300cc);
+			}
+			
+			#place_tag_icon img{
+				width: 90px;
+				
+				/* 範例：將黑色圖片轉換成巧克力深啡 (#4A2E19), 結合 invert()（反轉顏色）、sepia()（深褐色化）、saturate()（飽和度）和 hue-rotate()（色相旋轉） */
+				filter: invert(16%) sepia(35%) saturate(1915%) hue-rotate(341deg) brightness(92%) contrast(92%);
+			}
+			
+			#place_tag_icon:hover{
+				background:linear-gradient(#f0b300cc, #ffffff33);
+				text-shadow: 1px 1px 1px brown;
+				color: white;
+				border: 3px solid brown;
+				padding-top: 15px;
+			}
+			
+			#place_tag_icon:hover img{
+				filter: brightness(0) invert(1); /* 圖片變白色：*/
+				transform: scale(1.2); /* 放大 1.1 倍 (縮小可以用 0.9) */
+			}
+			
+			
+			
+			.place_tag_link {
+				text-decoration: none;
+				color: brown;
+			}
+			
+			.place_tag_link:hover{
+				text-decoration: none;
+				color: white;
+				
+			}
+			
+			/* introduction */ 
+			#group_media{
+				background-image: url('images/background.jpg');
+				padding: 0px 70px 0px 70px;
+			}	
+			
+			
+			#introduction_box{
+				border-radius: 15px;
+				width: 100%;
+				max-width: 700px;
+				padding: 30px;
+			}
+			
+			.introduction_text{
+				background-color: white;
+				border-radius: 0px 0px 0px 0px;
+				padding: 30px;
+				border: 1px solid grey;
+				width: 100%;
+				border-left: 5px solid blue;
+				font-size: 15px;
+			}
+			
+			.introduction_text h1{
+				font-size: 25px;
+				
+				
+			}
+			.introduction_text ul li{
+				margin: 10px;
+				color: #696363;
+			}
+			
+			
+			.introduction_text:hover{
+				transform: scale(1.1); /* 放大 1.1 倍 (縮小可以用 0.9) */
+				filter: brightness(1); /* 亮度變為 1.2 倍 */
+			}
+			
+			
+			#video_and_pic{
+				padding:50px;
+				padding-top:40px;
+				border-radius: 15px;
+
+				margin: 70px;
+				width: 100%;
+				max-width: 400px;
+
+				
+			}
+			
+			/* image */
+			.pic-grid-container{
+				display: inline-grid;
+				grid-template-columns: 300px auto;
+				grid-template-rows: auto auto;
+				
+				padding: 10px;
+				width: 500px;
+				height: 500px;
+				grid-column-gap: 10px;
+				grid-row-gap: 10px;
+				
+			}
+			
+			.pic-item1{
+				grid-row-start: 1;
+				grid-row-end: 3;
+				box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+			}
+			.pic-item1:hover, .pic-item2:hover, .pic-item3:hover{
+				box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+			}
+			
+			div.grid-container div{
+				padding:20px;
+				width: 100%;
+				font-size: 30px;
+				text-align: center;
+				
+			}
+			
+			.imgcss{
+				width: 100%;
+				height: 100%;
+				margin-right: 15px; 
+				border-radius: 8px;
+			}
+			
+			#img-reverse-left-and-right{
+				transform: scaleX(-1);
+			}
+			
+			Marquee{
+				padding:10px;
+			}
+			
+			/* video */
+			#dog_video{
+				padding:50px;
+				text-align: center;
+				
+			}
+			
+			#dog_video h1{
+				color: rgb(151 196 253);
+				text-shadow: 1px 1px 1px #0d4a81;
+				padding:20px;
+				text-align: center;
+				
+			}
+			
+			
+			/* card */
+			#background-2{
+				/*background-image:linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('images/france_3.jpg');
+				background-size: cover;
+				background-position: center;*/
+				padding: 80px 0px 80px 0px;
+				background: #a1a8d921;
+			}
+			
+			#pet_friendly_text{
+				color: #2a2222;
+				text-shadow: 2px 2px 1px #8ca3c5;
+				position: relative;
+				text-align: center;
+				font-size: 50px;
+				width:100%;
+				margin-bottom: 50px;
+
+			}
+			
+
+			.card{
+				height: auto; 
+				background-color: #fdddddb0 !important;
+				color: #383333;
+
+				max-height: 550px; 
+				
+			}
+				
+			.card-place-1, .card-place-2, .card-place-3{
+				background-size: cover;
+				background-repeat: no-repeat;
+				/*filter: brightness(95%); /* 變暗效果 */
+				
+			}
+			.card-place-1{
+				background-image: url('images/blue_card_6.jpg') ;	
+			}
+			
+			.card-place-2{
+				background-image: url('images/blue_card_5.jpg') ;
+			}
+			
+			.card-place-3{
+				background-image: url('images/blue_card_3.jpg') ;
+			}
+			
+			.card-title{
+				border-radius: 10px;
+				text-align: center;
+				text-shadow: 2px 2px 1px white;
+				color: black;
+				background-color: #c4dfe4b3 !important;
+				margin: 0px;
+				
+			}
+			.card-text{
+				border-radius: 10px;
+				padding: 10px;
+				background-color: #ffffffb0 !important;
+				
+			}
+			
+			
+			.card img{
+				width: 300px;
+				height: 300px;
+				padding: 10px;	 
+				border-radius: 15px;
+			}
+			
+			
+			.btn-secondary{
+				font-weight: bold;
+				background: #cf989d;
+			}
+			
+			
+			/* map */
+			#background-3{
+				/*background-image:linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('images/france_3.jpg');
+				background-size: cover;
+				background-position: center;*/
+				background-color: #efe7e7;
+
+			}
+	
+			.map-container {
+				position: relative;
+				width: 700px; /* 對齊你原本的地圖寬度 */
+				max-width: 100%;
+				margin: 170px auto 170px auto; /* 將原本 #map 的上下 margin 移到這裡，並置中 */
+				z-index: 1;
+			}
+			
+			#pink_block{
+				display: block;
+				position: absolute;
+				width: 350px;
+				height: 700px;
+				background-color: pink;
+				
+				top: -90px;
+				right: -50px;
+				z-index: 1;
+				margin:0;
+				
+			}
+			
+			#border_block{
+				display: block;
+				position: absolute;
+				width: 700px;
+				height: 600px;
+				border: 20px double #926262;
+				
+				top: 32px;
+				left: -55px;
+				z-index: 50;
+				margin:0;
+			}
+			
+			#map_text{
+				color: #292626;
+				text-shadow: 3px 3px 1px #956469;
+				position: absolute;
+				
+			/* 改用相對於 .map-container 的位置來定位 */
+				top: -50px;   /* 往上移出地圖框 */
+				left: -60px;  /* 往左移出地圖框 */
+				font-size: 90px;
+				z-index: 99;  /* 確保文字疊在地圖上方 */
+				margin: 0;
+				
+			}
+
+			#map_text_eng{
+				font-family: "Caveat", cursive;
+				font-optical-sizing: auto;
+				font-weight: <weight>;
+				font-style: normal;
+				color: #ffffff;
+				display:block;
+				    text-shadow: 3px 3px 1px #2a1d1d;
+				position: absolute;
+				
+			/* 改用 bottom 和 right 來釘在右下角 */
+				bottom: -30px; /* 往下移出地圖框 */
+				right: -20px;  /* 往右移出地圖框 */
+				font-size: 70px;
+				z-index: 99;
+				margin: 0;
+				
+				
+			}
+
+		
+			#map{
+				display: flex;
+				justify-content: center; /* 水平置中 */
+				
+				max-width: 100%; /* 讓它在手機版能自動縮小 */
+				margin: 0 auto; /* 讓整個容器水平置中 */
+				
+				
+				width: 100%; /* 寬度由父層 .map-container 決定 */
+				border: 30px solid transparent;
+				border-radius: 15px;
+				border-image: url("images/borderImage_2.png") 30% round;
+				box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.5);
+				overflow: hidden; /* 切掉 iframe 凸出的尖角 */
+				margin-top: 120px;
+				margin-bottom: 60px;
+				position: relative;
+				z-index:2;
+
+			}
+			
+			.map-iframe {
+				width: 100%;
+				height: 400px;
+				display: block; /* 消除 iframe 底部的神秘空白縫隙 */
+				border: none;   /* 清除原生邊框 */
+				background-color: blueviolet; /* 測試用背景，載入地圖後會被蓋掉 */	
+			}
+			
+			.our_service{
+				padding: 50px;
+				text-align: center;
+			}
+			
+			.our_service-grid{
+				display: inline-grid;
+				grid-template-columns: auto auto auto;
+				overflow: hidden;        /* 關鍵：防止圖片超出圓角外框 */
+				padding: 15px;
+			}
+			
+			.our_service-grid_item{
+				position: relative; /* 關鍵1：將卡片設為定位基準點 */
+				overflow: hidden;   /* 確保圖片和文字不會超出圓角 */
+				
+				background: white;
+				margin: 30px;
+				width: 400px;
+				height: 250px;
+				/*border: 5px solid gray;*/
+				border-radius: 15px;
+				gap: 20px;
+				box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+				box-sizing: border-box; /* 加入這行，確保 padding 和 border 包含在 400px 的總寬度內 */
+			}
+			
+			.our_service-grid_item img{
+				width: 100%;
+				height: 100%;
+				object-fit: cover; /* 保持比例填滿，超出部分自動裁切，不會把照片拉扁 */
+				border-radius: 10px; /* 可選：稍微加一點圓角會更好看 */
+				display: block; /* 消除圖片預設的底部微小空隙 */
+				transition: filter 0.3s ease; /* 讓變暗效果平滑過渡（0.3 秒） */
+				filter: brightness(80%); /* 變暗效果一點 */
+			}
+			.our_service-grid_item img:hover{
+				filter: brightness(30%); /* 變暗效果 */
+			}
+			
+			
+			.img_top{
+				object-position: 50% 20%;
+			}
+			
+			.our_service-grid_item h2{
+				position: absolute; /* 關鍵2：讓文字脫離一般排版，漂浮起來 */
+				top: 50%;          /* 往下推到卡片一半的位置 */
+				left: 50%;         /* 往右推到卡片一半的位置 */
+				transform: translate(-50%, -50%); /* 關鍵3：將文字本身的中心點拉回正中央 */
+				margin: 0;
+				z-index: 2;        /* 確保文字在圖片的上一層 */
+				
+
+				color: white;
+				text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.8);
+				font-size: 2rem;
+
+			}
+			
+
+			
+			#contactUs_company_profile,#contactUs_company_information, #contactUs_form, #contactUs_location{
+				padding: 50px;
+				margin: 50px;
+				border-radius: 15px;
+			}
+			
+			#contactUs_company_profile h2, #contactUs_company_information h2{
+				font-size: 25px;
+			}
+			
+			#contactUs_company_profile h2 span, #contactUs_company_information h2 span{
+				font-size: 40px;
+				border-bottom: 5px solid #3c3cb9;
+			}
+			
+			#contactUs_company_profile h3, #contactUs_company_information h3{
+				font-size: 20px;
+			}
+			
+			#contactUs_company_information h4{
+				font-size: 15px;
+			}
+			
+			#contactUs_company_profile{
+				background:linear-gradient(#a3a9df, #cfd4ff);
+				width:100%;
+				max-width: 500px;
+			}
+			
+			#dogSound{
+				font-size: 20px;
+				color: white;
+			}
+			
+			#profile_image img{
+				background: white;
+				border-radius: 15px;
+				border: 5px double lightgray;
+			}
+			
+			#contactUs_company_information{
+				background:linear-gradient(#cfd4ff, #ffe2e2);
+				width:100%;
+				max-width: 500px;
+			}
+			
+
+			#contactUs_form{
+				background:linear-gradient(#e9c55b, #ffe2e2);
+				width:100%;
+				max-width: 600px;
+			}
+			
+			#contactUs_location{
+				text-align: center;
+			}
+
+			/* 手機版 */
+			@media (max-width: 768px) {
+
+			}
+
+			/* =========================================
+			   手機版響應式設計 (Mobile RWD)
+			   當螢幕寬度小於 768px 時套用以下樣式
+			   ========================================= */
+			@media (max-width: 768px) {
+				/* --- 1. 全局與導覽列 --- */
+				body {
+					overflow-x: hidden; /* 防止畫面因為凸出元素產生水平卷軸 */
+				}
+				
+				/* 隱藏漂浮的裝飾性小狗玩具，避免遮擋手機螢幕閱讀與點擊 */
+				.dog_toy_left_top, .dog_toy_left_center, .dog_toy_left_bottom, 
+				.dog_toy_right_top, .dog_toy_right_center, .dog_toy_right_bottom {
+					display: none !important;
+				}
+
+				/* --- 2. 橫幅區塊 (Banner) --- */
+				#banner_image_size {
+					width: 100%;
+					padding: 20px;
+					height: auto;
+				}
+				.dog_pic {
+					max-height: 250px; /* 在手機上縮小圖片高度 */
+					transform: scale(1); /* 取消預設的放大以免超出螢幕 */
+				}
+				#banner_text, #banner_place_text {
+					width: 90%;
+					padding: 20px;
+					margin: 10px auto 30px auto;
+					height: auto;
+				}
+				#banner_text h1, #banner_place_text h1 {
+					font-size: 40px; /* 縮小標題字體 */
+				}
+
+				/* --- 3. 國家標籤區塊 (Place Tags) --- */
+				#place_tag {
+					padding: 20px;
+				}
+				#place_tag .row {
+					flex-direction: column; /* 讓標籤上下排列 */
+					align-items: center;
+				}
+				#place_tag_icon {
+					width: 100%;
+					max-width: 300px;
+					margin: 10px 0;
+				}
+
+				/* --- 4. 介紹與媒體區塊 (Introduction) --- */
+				#group_media {
+					padding: 20px;
+					flex-direction: column; /* 強制上下排列 */
+
+				}
+				
+				/* 覆寫 Bootstrap 的自訂欄寬，讓區塊佔滿手機螢幕 */
+				#video_and_pic, #introduction_box {
+					width: 100%;
+					max-width: 100%;
+					margin: 10px 0;
+					padding: 5px;
+				}
+				
+				/* 重構相片網格，改為單欄上下排列 */
+				.pic-grid-container {
+					width: 100%;
+					height: auto;
+					display: flex;
+					flex-direction: column;
+				}
+				
+				#dog_video{
+					
+					width: 100%;
+				}
+				
+				
+				.imgcss {
+					margin-right: 0;
+					margin-bottom: 10px;
+				}				
+				
+				.card{
+					height: auto;
+					width: 100%;
+					margin: 0px;
+				}
+				
+
+
+
+				/* --- 5. 我們的服務 (Services) --- */
+				.our_service {
+					padding: 20px;
+				}
+				.our_service-grid {
+					grid-template-columns: 1fr; /* 將原本的三欄改為單欄 */
+					padding: 5px;
+				}
+				.our_service-grid_item {
+					width: 100%; /* 取消原本寫死的 400px */
+					max-width: 100%;
+					margin: 15px 0;
+				}
+
+				/* --- 6. 聯絡我們頁面 (Contact Us) --- */
+				#contactUs_banner {
+					height: auto;
+					padding: 40px 20px;
+				}
+				/* 覆寫 HTML 中的 .col-5 使其在手機上變為全寬 */
+				.container .row .col-5 {
+					width: 100%;
+				}
+				/* 取消原本寫死的 500px 與 600px 寬度 */
+				#contactUs_company_profile, 
+				#contactUs_company_information, 
+				#contactUs_form {
+					width: 100%;
+					margin: 20px 0;
+					padding: 20px;
+					box-sizing: border-box;
+				}
+				/* 聯絡我們地圖 */
+				#contactUs_location iframe, map_frame {
+					width: 100%;
+					height: 300px;
+				}
+				
+
+			}
